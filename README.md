@@ -30,5 +30,4 @@ Source: https://www.kaggle.com/datasets/carrie1/ecommerce-data
 - Custom theme design
 
 ## Author
-Student at Daffodil International University
-Aspiring Data Analyst
+Minhaz Alam Jisan
